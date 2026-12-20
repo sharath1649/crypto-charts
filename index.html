@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Crypto charts</title>
+<style>
+  html, body { margin: 0; height: 100%; background: #131722; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+  .wrap { display: flex; gap: 8px; height: calc(100% - 22px); padding: 8px 8px 0; box-sizing: border-box; }
+  .card { flex: 1; min-width: 0; height: 100%; }
+  .tradingview-widget-container,
+  .tradingview-widget-container__widget { height: 100%; width: 100%; }
+  .foot { height: 22px; line-height: 22px; text-align: center; font-size: 11px; }
+  .foot a { color: #787b86; text-decoration: none; }
+  @media (max-width: 600px) { .wrap { flex-direction: column; } }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <div class="card">
+    <div class="tradingview-widget-container">
+      <div class="tradingview-widget-container__widget"></div>
+      <script type="text/javascript" src="https://s3.tradingview.com/external-embedding/embed-widget-symbol-overview.js" async>
+      {
+        "symbols": [["Bitcoin", "COINBASE:BTCUSD|1D"]],
+        "chartOnly": false,
+        "width": "100%",
+        "height": "100%",
+        "autosize": true,
+        "locale": "en",
+        "colorTheme": "dark",
+        "chartType": "area"
+      }
+      </script>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="tradingview-widget-container">
+      <div class="tradingview-widget-container__widget"></div>
+      <script type="text/javascript" src="https://s3.tradingview.com/external-embedding/embed-widget-symbol-overview.js" async>
+      {
+        "symbols": [["Solana", "COINBASE:SOLUSD|1D"]],
+        "chartOnly": false,
+        "width": "100%",
+        "height": "100%",
+        "autosize": true,
+        "locale": "en",
+        "colorTheme": "dark",
+        "chartType": "area"
+      }
+      </script>
+    </div>
+  </div>
+
+</div>
+<div class="foot"><a href="https://www.tradingview.com/" rel="noopener nofollow" target="_blank">Charts by TradingView</a></div>
+</body>
+</html>
